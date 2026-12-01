@@ -1,0 +1,15 @@
+# Arquivos compilados e pastas geradas pelo Maven.
+target/
+data/
+*.class
+
+# Configurações locais do VS Code e outras IDEs.
+.vscode/
+.idea/
+*.iml
+
+# Arquivos locais e temporários.
+*.log
+.env
+.DS_Store
+Thumbs.db
